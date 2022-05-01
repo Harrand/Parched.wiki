@@ -16,8 +16,8 @@ Image below shows an example level.
     * This means that red balls pass straight through it, going straight into the grey void.
 * Blue bar indicates a special trigger. Triggers affect a ball that touches it in some way.
     * In this level, any ball that touches the trigger turns blue.
-* Blue and black dotted area is another trigger.
-    * The opposite of the former trigger - It blocks any blue balls!
+* Blue and black dotted area is also selective.
+    * Also blocks blue balls! This means blue balls are blocked from reaching the goal.
 * Gold circle represents the goal.
 
 <details>
